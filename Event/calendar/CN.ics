@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hello-CTF//CN//
+CALSCALE:GREGORIAN
+X-WR-CALNAME:CN
+BEGIN:VEVENT
+SUMMARY:2026年电信和互联网行业网络安全管理员职业技能竞赛
+DTSTART:20261030T040000Z
+DTEND:20261030T100000Z
+UID:8cdb996b9b98d26819b91f0c2abe8955
+DTSTAMP:20261226T040319Z
+URL:https://mp.weixin.qq.com/s/DFokodTJ4nm30TQ7ffzWug
+DESCRIPTION:https://mp.weixin.qq.com/s/DFokodTJ4nm30TQ7ffzWug | 竞赛分为选拔赛和全国总决赛两个阶段。（一）选拔赛阶段：2026年10月30日前完成（二）全国总决赛阶段：2026年11月30日前完成由竞赛组委会统一组织全国总决赛。比赛时间未定，详细见https://mp.weixin.qq.com/s/DFokodTJ4nm30TQ7ffzWug
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:第五届中国研究生网络安全创新大赛（决赛）
+DTSTART:20261225T160000Z
+DTEND:20261227T155900Z
+UID:c52d0032687d0f50737a24e4bf57ec93
+DTSTAMP:20261226T040319Z
+URL:https://cpipc.acge.org.cn/cw/contestNews/detail/2c90800c8093eef401809d33b36f0652/2c9080199ed8b78d019ed96ceea21560
+DESCRIPTION:https://cpipc.acge.org.cn/cw/contestNews/detail/2c90800c8093eef401809d33b36f0652/2c9080199ed8b78d019ed96ceea21560 | 赛制/类型:AWDPlus+靶场渗透（决赛）地点：哈尔滨市南岗区
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BITs2CTF 2026（决赛）
+DTSTART:20261101T010000Z
+DTEND:20261101T090000Z
+UID:7af0323cedad1857a04f24b226742942
+DTSTAMP:20261226T040319Z
+URL:https://zone.ci/secarticles/wx/553536.html
+DESCRIPTION:https://zone.ci/secarticles/wx/553536.html | 赛制/类型:线下决赛地点：北京理工大学良乡校区（北京）
+END:VEVENT
+END:VCALENDAR
